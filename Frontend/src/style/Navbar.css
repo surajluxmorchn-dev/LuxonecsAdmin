@@ -1,0 +1,105 @@
+.top-navbar {
+    position: absolute;
+    z-index: 20;
+    top: 7px;
+    right: 28px;
+    display: flex;
+    min-width: 0;
+    height: 19px;
+    align-items: stretch;
+    padding: 0;
+    background: transparent;
+}
+
+.navbar-links {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 18px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.navbar-links::-webkit-scrollbar {
+    display: none;
+}
+
+.navbar-links a {
+    position: relative;
+    flex: 0 0 auto;
+    padding: 0 2px;
+    color: #77788a;
+    font-size: 10px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition:
+        color 160ms ease,
+        transform 120ms ease;
+}
+
+.navbar-links a::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    background: transparent;
+    content: "";
+    transform: scaleX(0);
+    transform-origin: left;
+    transition:
+        background-color 160ms ease,
+        transform 180ms ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+    color: #53675f;
+}
+
+.navbar-links a.active {
+    font-weight: 700;
+}
+
+.navbar-links a.active::after {
+    background: #075b4b;
+    transform: scaleX(1);
+}
+
+.navbar-links a:hover::after {
+    background: #8784c7;
+    transform: scaleX(1);
+}
+
+.navbar-links a:active {
+    transform: scale(0.97);
+}
+
+.navbar-links a:focus-visible {
+    outline: 2px solid #5369a0;
+    outline-offset: 3px;
+}
+
+#validity,
+#offer-analytics {
+    scroll-margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+    .top-navbar {
+        right: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar-links a,
+    .navbar-links a::after {
+        transition: none;
+    }
+
+    .navbar-links a:active {
+        transform: none;
+    }
+}

@@ -1,0 +1,103 @@
+.bu-page-wrapper {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 24px;
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.bu-main-content {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* 2 Column Layout */
+.bu-layout-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.bu-left-column {
+  min-width: 0;
+}
+
+.bu-right-column {
+  min-width: 0;
+}
+
+/* Right Workspace Card */
+.bu-vendor-workspace-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+/* Toast Notification */
+.bu-toast-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  z-index: 2000;
+  font-size: 13.5px;
+  font-weight: 500;
+  animation: buToastSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes buToastSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bu-toast-success {
+  border-left: 4px solid #15803d;
+  color: #166534;
+}
+
+.bu-toast-error {
+  border-left: 4px solid #dc2626;
+  color: #991b1b;
+}
+
+.bu-toast-info {
+  border-left: 4px solid #2563eb;
+  color: #1e40af;
+}
+
+.bu-toast-icon {
+  display: flex;
+  align-items: center;
+}
+
+.bu-toast-text {
+  color: #1e293b;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .bu-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .bu-page-wrapper {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "periodLabels": {
+    "7 days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "30 days": ["Week 1", "Week 2", "Week 3", "Week 4"],
+    "90 days": ["Month 1", "Month 2", "Month 3"],
+    "This year": ["Q1", "Q2", "Q3", "Q4"]
+  },
+  "aggregateData": {
+    "7 days": {
+      "stats": {
+        "avgRating": 4.4,
+        "avgRatingChange": -5.7,
+        "fulfillmentRate": 93.8,
+        "fulfillmentChange": 4.2,
+        "cancellationRate": 4.7,
+        "cancellationChange": -1.9,
+        "totalBookings": 921,
+        "totalBookingsChange": 2.4,
+        "earnings": "₹3.18 L",
+        "earningsChange": 5.0
+      },
+      "trends": {
+        "Earnings": [35500, 27500, 19500, 35000, 10500, 46500, 47000],
+        "Bookings": [142, 110, 78, 140, 42, 186, 188],
+        "Fulfillment": [92.5, 93.1, 91.8, 94.2, 90.5, 95.8, 93.8]
+      },
+      "reviews": {
+        "average": 4.4,
+        "totalCount": "2,645",
+        "breakdown": [
+          { "star": 5, "percentage": 69, "count": 1825 },
+          { "star": 4, "percentage": 17, "count": 450 },
+          { "star": 3, "percentage": 7, "count": 185 },
+          { "star": 2, "percentage": 5, "count": 132 },
+          { "star": 1, "percentage": 2, "count": 53 }
+        ]
+      }
+    },
+    "30 days": {
+      "stats": {
+        "avgRating": 4.5,
+        "avgRatingChange": 2.1,
+        "fulfillmentRate": 94.5,
+        "fulfillmentChange": 3.8,
+        "cancellationRate": 4.2,
+        "cancellationChange": -0.8,
+        "totalBookings": 3840,
+        "totalBookingsChange": 8.5,
+        "earnings": "₹13.4 L",
+        "earningsChange": 12.0
+      },
+      "trends": {
+        "Earnings": [280000, 310000, 360000, 390000],
+        "Bookings": [820, 910, 1020, 1090],
+        "Fulfillment": [93.2, 94.0, 94.8, 95.2]
+      },
+      "reviews": {
+        "average": 4.5,
+        "totalCount": "10,920",
+        "breakdown": [
+          { "star": 5, "percentage": 72, "count": 7862 },
+          { "star": 4, "percentage": 16, "count": 1747 },
+          { "star": 3, "percentage": 6, "count": 655 },
+          { "star": 2, "percentage": 4, "count": 437 },
+          { "star": 1, "percentage": 2, "count": 219 }
+        ]
+      }
+    },
+    "90 days": {
+      "stats": {
+        "avgRating": 4.5,
+        "avgRatingChange": 3.4,
+        "fulfillmentRate": 94.8,
+        "fulfillmentChange": 5.1,
+        "cancellationRate": 3.9,
+        "cancellationChange": -1.2,
+        "totalBookings": 11450,
+        "totalBookingsChange": 15.2,
+        "earnings": "₹40.2 L",
+        "earningsChange": 18.5
+      },
+      "trends": {
+        "Earnings": [1180000, 1340000, 1500000],
+        "Bookings": [3400, 3850, 4200],
+        "Fulfillment": [93.8, 94.6, 95.5]
+      },
+      "reviews": {
+        "average": 4.5,
+        "totalCount": "32,480",
+        "breakdown": [
+          { "star": 5, "percentage": 74, "count": 24035 },
+          { "star": 4, "percentage": 15, "count": 4872 },
+          { "star": 3, "percentage": 6, "count": 1949 },
+          { "star": 2, "percentage": 3, "count": 974 },
+          { "star": 1, "percentage": 2, "count": 650 }
+        ]
+      }
+    },
+    "This year": {
+      "stats": {
+        "avgRating": 4.6,
+        "avgRatingChange": 4.8,
+        "fulfillmentRate": 95.2,
+        "fulfillmentChange": 6.4,
+        "cancellationRate": 3.5,
+        "cancellationChange": -2.3,
+        "totalBookings": 46200,
+        "totalBookingsChange": 22.0,
+        "earnings": "₹1.62 Cr",
+        "earningsChange": 24.5
+      },
+      "trends": {
+        "Earnings": [3200000, 3900000, 4300000, 4800000],
+        "Bookings": [9800, 11400, 12200, 12800],
+        "Fulfillment": [94.1, 94.9, 95.5, 96.0]
+      },
+      "reviews": {
+        "average": 4.6,
+        "totalCount": "128,500",
+        "breakdown": [
+          { "star": 5, "percentage": 76, "count": 97660 },
+          { "star": 4, "percentage": 14, "count": 17990 },
+          { "star": 3, "percentage": 5, "count": 6425 },
+          { "star": 2, "percentage": 3, "count": 3855 },
+          { "star": 1, "percentage": 2, "count": 2570 }
+        ]
+      }
+    }
+  },
+  "vendors": [
+    {
+      "id": "v1",
+      "name": "Kongu Kitchen",
+      "category": "Events",
+      "rating": 4.9,
+      "reviewsCount": 640,
+      "bookings": 312,
+      "fulfillmentRate": 99.1,
+      "cancelledRate": 0.9,
+      "earnings": "₹84.2k",
+      "earningsRaw": 84200,
+      "momGrowth": 8.4,
+      "status": "Top performer",
+      "barColor": "#1b4332",
+      "trends": {
+        "7 days": {
+          "Earnings": [11200, 10500, 8200, 11800, 5100, 18500, 18900],
+          "Bookings": [42, 39, 31, 44, 20, 68, 68],
+          "Fulfillment": [98.8, 99.0, 98.6, 99.2, 98.4, 99.5, 99.1]
+        },
+        "30 days": {
+          "Earnings": [58000, 66000, 75000, 84200],
+          "Bookings": [215, 245, 280, 312],
+          "Fulfillment": [98.5, 98.8, 98.9, 99.1]
+        },
+        "90 days": {
+          "Earnings": [170000, 210000, 252000],
+          "Bookings": [640, 780, 936],
+          "Fulfillment": [98.2, 98.7, 99.1]
+        },
+        "This year": {
+          "Earnings": [440000, 530000, 650000, 820000],
+          "Bookings": [1700, 2050, 2450, 3100],
+          "Fulfillment": [98.0, 98.4, 98.8, 99.1]
+        }
+      }
+    },
+    {
+      "id": "v2",
+      "name": "Vaigai Live Events",
+      "category": "Events",
+      "rating": 4.7,
+      "reviewsCount": 512,
+      "bookings": 245,
+      "fulfillmentRate": 97.8,
+      "cancelledRate": 2.1,
+      "earnings": "₹68.5k",
+      "earningsRaw": 68500,
+      "momGrowth": 6.8,
+      "status": "Top performer",
+      "barColor": "#d97706",
+      "trends": {
+        "7 days": {
+          "Earnings": [9100, 8400, 6200, 9300, 3800, 15400, 16300],
+          "Bookings": [33, 30, 22, 33, 14, 55, 58],
+          "Fulfillment": [97.5, 97.6, 97.2, 97.9, 96.8, 98.2, 97.8]
+        },
+        "30 days": {
+          "Earnings": [46000, 52000, 60000, 68500],
+          "Bookings": [165, 185, 215, 245],
+          "Fulfillment": [97.0, 97.4, 97.6, 97.8]
+        },
+        "90 days": {
+          "Earnings": [135000, 164000, 205000],
+          "Bookings": [480, 590, 735],
+          "Fulfillment": [96.8, 97.3, 97.8]
+        },
+        "This year": {
+          "Earnings": [345000, 415000, 505000, 645000],
+          "Bookings": [1340, 1600, 1920, 2450],
+          "Fulfillment": [96.5, 97.0, 97.5, 97.8]
+        }
+      }
+    },
+    {
+      "id": "v3",
+      "name": "Biryani Bay",
+      "category": "Dining",
+      "rating": 4.6,
+      "reviewsCount": 890,
+      "bookings": 430,
+      "fulfillmentRate": 96.5,
+      "cancelledRate": 3.2,
+      "earnings": "₹1.12 L",
+      "earningsRaw": 112000,
+      "momGrowth": 9.2,
+      "status": "Top performer",
+      "barColor": "#b45309",
+      "trends": {
+        "7 days": {
+          "Earnings": [15200, 13100, 9400, 14800, 5800, 26500, 27200],
+          "Bookings": [58, 50, 36, 57, 22, 102, 105],
+          "Fulfillment": [96.2, 96.0, 95.8, 96.6, 95.3, 96.9, 96.5]
+        },
+        "30 days": {
+          "Earnings": [78000, 89000, 101000, 112000],
+          "Bookings": [300, 342, 388, 430],
+          "Fulfillment": [95.8, 96.1, 96.3, 96.5]
+        },
+        "90 days": {
+          "Earnings": [225000, 275000, 336000],
+          "Bookings": [865, 1050, 1290],
+          "Fulfillment": [95.4, 96.0, 96.5]
+        },
+        "This year": {
+          "Earnings": [575000, 690000, 840000, 1070000],
+          "Bookings": [2200, 2650, 3200, 4100],
+          "Fulfillment": [95.0, 95.5, 96.1, 96.5]
+        }
+      }
+    },
+    {
+      "id": "v4",
+      "name": "Green Arena Sports",
+      "category": "Play",
+      "rating": 4.8,
+      "reviewsCount": 720,
+      "bookings": 350,
+      "fulfillmentRate": 98.2,
+      "cancelledRate": 1.4,
+      "earnings": "₹92.0k",
+      "earningsRaw": 92000,
+      "momGrowth": 5.5,
+      "status": "Top performer",
+      "barColor": "#991b1b",
+      "trends": {
+        "7 days": {
+          "Earnings": [11500, 10800, 7600, 12200, 4200, 22500, 23200],
+          "Bookings": [44, 41, 29, 46, 16, 85, 89],
+          "Fulfillment": [97.8, 98.1, 97.5, 98.3, 97.0, 98.8, 98.2]
+        },
+        "30 days": {
+          "Earnings": [61000, 70000, 81000, 92000],
+          "Bookings": [232, 266, 308, 350],
+          "Fulfillment": [97.3, 97.6, 97.9, 98.2]
+        },
+        "90 days": {
+          "Earnings": [178000, 218000, 276000],
+          "Bookings": [680, 830, 1050],
+          "Fulfillment": [97.0, 97.6, 98.2]
+        },
+        "This year": {
+          "Earnings": [455000, 550000, 670000, 865000],
+          "Bookings": [1780, 2120, 2580, 3320],
+          "Fulfillment": [96.8, 97.3, 97.8, 98.2]
+        }
+      }
+    },
+    {
+      "id": "v5",
+      "name": "Madurai Meals",
+      "category": "Dining",
+      "rating": 4.5,
+      "reviewsCount": 410,
+      "bookings": 198,
+      "fulfillmentRate": 95.8,
+      "cancelledRate": 3.8,
+      "earnings": "₹48.0k",
+      "earningsRaw": 48000,
+      "momGrowth": 7.3,
+      "status": "Top performer",
+      "barColor": "#881337",
+      "trends": {
+        "7 days": {
+          "Earnings": [6400, 5800, 3900, 6300, 2300, 11400, 11900],
+          "Bookings": [26, 24, 16, 26, 10, 47, 49],
+          "Fulfillment": [95.7, 95.5, 95.3, 96.1, 94.8, 96.2, 95.8]
+        },
+        "30 days": {
+          "Earnings": [33500, 38000, 42500, 48000],
+          "Bookings": [138, 156, 175, 198],
+          "Fulfillment": [95.1, 95.5, 95.7, 95.8]
+        },
+        "90 days": {
+          "Earnings": [98000, 118000, 144000],
+          "Bookings": [400, 485, 594],
+          "Fulfillment": [94.8, 95.3, 95.8]
+        },
+        "This year": {
+          "Earnings": [250000, 300000, 365000, 460000],
+          "Bookings": [970, 1150, 1380, 1760],
+          "Fulfillment": [94.5, 95.0, 95.5, 95.8]
+        }
+      }
+    },
+    {
+      "id": "v6",
+      "name": "Goal Park",
+      "category": "Store",
+      "rating": 4.8,
+      "reviewsCount": 530,
+      "bookings": 203,
+      "fulfillmentRate": 98.4,
+      "cancelledRate": 1.5,
+      "earnings": "₹53.5k",
+      "earningsRaw": 53500,
+      "momGrowth": 4.9,
+      "status": "Top performer",
+      "barColor": "#1b4332",
+      "trends": {
+        "7 days": {
+          "Earnings": [6400, 6000, 4000, 6800, 2200, 13500, 14600],
+          "Bookings": [26, 24, 16, 27, 10, 48, 52],
+          "Fulfillment": [98.1, 98.4, 97.7, 98.5, 97.2, 99.0, 98.4]
+        },
+        "30 days": {
+          "Earnings": [35500, 40500, 46500, 53500],
+          "Bookings": [137, 154, 177, 203],
+          "Fulfillment": [97.4, 97.9, 98.1, 98.4]
+        },
+        "90 days": {
+          "Earnings": [104000, 127000, 157000],
+          "Bookings": [395, 485, 590],
+          "Fulfillment": [97.1, 97.8, 98.4]
+        },
+        "This year": {
+          "Earnings": [265000, 320000, 390000, 500000],
+          "Bookings": [1040, 1230, 1490, 1910],
+          "Fulfillment": [96.8, 97.4, 98.0, 98.4]
+        }
+      }
+    },
+    {
+      "id": "v7",
+      "name": "Turf and Sports",
+      "category": "Activity",
+      "rating": 4.4,
+      "reviewsCount": 340,
+      "bookings": 165,
+      "fulfillmentRate": 94.2,
+      "cancelledRate": 4.6,
+      "earnings": "₹39.5k",
+      "earningsRaw": 39500,
+      "momGrowth": 6.1,
+      "status": "Top performer",
+      "barColor": "#1b4332",
+      "trends": {
+        "7 days": {
+          "Earnings": [4800, 4300, 3100, 5100, 1700, 10200, 10300],
+          "Bookings": [20, 18, 13, 21, 7, 43, 43],
+          "Fulfillment": [93.8, 94.1, 93.5, 94.4, 92.9, 94.8, 94.2]
+        },
+        "30 days": {
+          "Earnings": [26500, 30500, 35000, 39500],
+          "Bookings": [110, 126, 145, 165],
+          "Fulfillment": [93.4, 93.8, 94.0, 94.2]
+        },
+        "90 days": {
+          "Earnings": [78000, 96000, 118500],
+          "Bookings": [325, 400, 495],
+          "Fulfillment": [93.0, 93.6, 94.2]
+        },
+        "This year": {
+          "Earnings": [195000, 240000, 295000, 375000],
+          "Bookings": [780, 950, 1160, 1480],
+          "Fulfillment": [92.6, 93.2, 93.8, 94.2]
+        }
+      }
+    }
+  ]
+}

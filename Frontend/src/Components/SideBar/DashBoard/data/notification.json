@@ -1,0 +1,80 @@
+{
+  "gateways": [
+    {
+      "id": "email",
+      "type": "Email",
+      "provider": "SendGrid - SMTP",
+      "icon": "email",
+      "connected": true,
+      "enabled": true,
+      "sender": "alerts@yourstore.com"
+    },
+    {
+      "id": "sms",
+      "type": "SMS",
+      "provider": "Twilio - MSG91",
+      "icon": "sms",
+      "connected": true,
+      "enabled": true,
+      "sender": "MYSTORE"
+    }
+  ],
+  "apiKeys": [
+    {
+      "id": 1,
+      "name": "Order alerts server",
+      "key": "sg_live_••••••••91f",
+      "fullKey": "sg_live_abc123xyz91f",
+      "channel": "Email",
+      "created": "12 Aug 2026",
+      "lastUsed": "Today",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "OTP Service",
+      "key": "tw_live_••••••••7c20",
+      "fullKey": "tw_live_def456uvw7c20",
+      "channel": "SMS",
+      "created": "09 Sep 2026",
+      "lastUsed": "2 hours ago",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Legacy Mailer",
+      "key": "sg_live_••••••••3d06",
+      "fullKey": "sg_live_ghi789rst3d06",
+      "channel": "Email",
+      "created": "12 Jan 2026",
+      "lastUsed": "30 Jan 2026",
+      "status": "Revoked"
+    }
+  ],
+  "templates": [
+    {
+      "id": 1,
+      "name": "Order confirmed",
+      "channel": "Email",
+      "trigger": "Order placed",
+      "lastEdited": "20 Oct 2026",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Payout processed",
+      "channel": "SMS",
+      "trigger": "Payout completed",
+      "lastEdited": "02 Oct 2026",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "OTP Verification",
+      "channel": "Email",
+      "trigger": "Login attempt",
+      "lastEdited": "18 Oct 2026",
+      "status": "Draft"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+.confirmation-dialog {
+    width: min(440px, calc(100vw - 32px));
+    max-width: none;
+    padding: 26px;
+    border: 1px solid #e6e9ef;
+    border-radius: 14px;
+    background: #fff;
+    color: #242a33;
+    box-shadow: 0 24px 70px rgb(15 23 42 / 24%);
+    animation: confirmation-dialog-enter 180ms ease-out both;
+}
+
+.confirmation-dialog::backdrop {
+    background: rgb(19 27 40 / 54%);
+    backdrop-filter: blur(2px);
+}
+
+.confirmation-dialog__heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.confirmation-dialog__icon {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    place-items: center;
+    border-radius: 50%;
+    background: #fff1ed;
+    color: #c24d3c;
+}
+
+.confirmation-dialog__icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.confirmation-dialog__eyebrow {
+    margin: 0 0 3px;
+    color: #7a818c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.confirmation-dialog h2 {
+    color: #242a33;
+    font-size: 19px;
+    line-height: 1.3;
+}
+
+.confirmation-dialog__message {
+    margin: 20px 0 24px;
+    color: #626b78;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.confirmation-dialog__message strong {
+    color: #303844;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-dialog__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.confirmation-dialog__actions button {
+    min-width: 94px;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition:
+        background-color 140ms ease,
+        border-color 140ms ease,
+        box-shadow 140ms ease,
+        transform 120ms ease;
+}
+
+.confirmation-dialog__cancel {
+    border-color: #dce1e8 !important;
+    background: #fff;
+    color: #48515e;
+}
+
+.confirmation-dialog__cancel:hover {
+    border-color: #c4ccd7 !important;
+    background: #f5f7fa;
+}
+
+.confirmation-dialog__delete {
+    background: #bd3f45;
+    color: #fff;
+}
+
+.confirmation-dialog__delete:hover {
+    background: #a92f36;
+    box-shadow: 0 4px 10px rgb(169 47 54 / 22%);
+}
+
+.confirmation-dialog__actions button:active {
+    transform: translateY(1px);
+}
+
+.confirmation-dialog__actions button:focus-visible {
+    outline: 2px solid #5369a0;
+    outline-offset: 3px;
+}
+
+@keyframes confirmation-dialog-enter {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    .confirmation-dialog {
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .confirmation-dialog,
+    .confirmation-dialog__actions button {
+        animation: none;
+        transition: none;
+    }
+}

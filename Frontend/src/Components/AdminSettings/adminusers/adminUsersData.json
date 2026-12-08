@@ -1,0 +1,8 @@
+[
+  { "id": "LC001", "name": "Priya Sharma", "email": "priyash@gmail.com", "role": "Admin", "status": "Active" },
+  { "id": "LC002", "name": "Harish Kumar", "email": "harishk@gmail.com", "role": "Manager", "status": "Active" },
+  { "id": "LC003", "name": "Balakrishna", "email": "balak@gmail.com", "role": "Editor", "status": "Active" },
+  { "id": "LC004", "name": "Pramoth Kumar", "email": "pramothk@gmail.com", "role": "Viewer", "status": "Inactive" },
+  { "id": "LC005", "name": "Syed Fazil", "email": "syedf@gmail.com", "role": "Editor", "status": "Active" },
+  { "id": "LC006", "name": "Pandian", "email": "pandiank@gmail.com", "role": "Admin", "status": "Active" }
+]

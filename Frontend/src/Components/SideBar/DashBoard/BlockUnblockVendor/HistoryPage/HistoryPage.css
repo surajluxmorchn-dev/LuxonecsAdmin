@@ -1,0 +1,363 @@
+.bu-history-page-wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+  animation: buHpFadeIn 0.15s ease-out;
+}
+
+@keyframes buHpFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bu-hp-header-section {
+  margin-bottom: 20px;
+}
+
+.bu-hp-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* History Page Stats */
+.bu-hp-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.bu-stat-blocked {
+  color: #dc2626 !important;
+}
+
+.bu-stat-unblocked {
+  color: #15803d !important;
+}
+
+/* Main Table Card */
+.bu-hp-table-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+/* Navigation Tabs Bar above Search Bar (Image 2 style) */
+.bu-hp-tab-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 18px;
+  gap: 16px;
+}
+
+.bu-hp-tab-group {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.bu-hp-tab-group::-webkit-scrollbar {
+  display: none;
+}
+
+.bu-hp-close-btn {
+  background: none;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #64748b;
+  margin-bottom: 6px;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.bu-hp-close-btn:hover {
+  background-color: #fee2e2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+.bu-hp-tab-btn {
+  background: none;
+  border: none;
+  padding: 10px 4px 14px 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  white-space: nowrap;
+  position: relative;
+  transition: color 0.15s ease;
+}
+
+.bu-hp-tab-btn:hover {
+  color: #0f172a;
+}
+
+.bu-hp-tab-btn.active {
+  color: #047857;
+  font-weight: 600;
+}
+
+.bu-hp-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  background-color: #059669;
+  border-radius: 2px 2px 0 0;
+}
+
+.bu-hp-search-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.bu-hp-search {
+  max-width: 360px;
+  margin-bottom: 0 !important;
+  flex: 1;
+}
+
+.bu-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.bu-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.bu-hp-table th {
+  padding: 12px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #475569;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.bu-hp-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #1e293b;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.bu-cell-amt {
+  font-weight: 600;
+  color: #047857;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* Badges */
+.bu-history-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.bu-history-badge.blocked {
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.bu-history-badge.unblocked {
+  background-color: #ecfdf5;
+  color: #15803d;
+  border: 1px solid #a7f3d0;
+}
+
+/* Monthly Report Reference UI Styles */
+.bu-monthly-report-view {
+  animation: buHpFadeIn 0.15s ease-out;
+}
+
+.bu-monthly-report-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 440px;
+}
+
+.bu-monthly-search-wrapper {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.bu-monthly-search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.bu-monthly-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 12px 8px 34px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #0f172a;
+  outline: none;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease;
+}
+
+.bu-monthly-search-input:focus {
+  border-color: #059669;
+}
+
+.bu-monthly-dropdowns-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.bu-monthly-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bu-monthly-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.bu-monthly-select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #0f172a;
+  background-color: #ffffff;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.bu-monthly-select:focus {
+  border-color: #059669;
+}
+
+.bu-view-report-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #047857;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.bu-view-report-btn:hover {
+  background-color: #065f46;
+}
+
+.bu-monthly-divider {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 18px 0;
+}
+
+.bu-monthly-results-header {
+  margin-bottom: 16px;
+}
+
+.bu-monthly-results-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.bu-monthly-table {
+  width: 100%;
+}
+
+.bu-monthly-table th.bu-col-month {
+  width: 18%;
+}
+
+.bu-monthly-table th.bu-col-date {
+  width: 20%;
+}
+
+.bu-monthly-table th.bu-col-vendor {
+  width: 26%;
+}
+
+.bu-monthly-table th.bu-col-amt {
+  width: 22%;
+}
+
+.bu-monthly-table th.bu-col-action {
+  width: 14%;
+}
+
+.bu-cell-business-name {
+  display: block;
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+@media (max-width: 768px) {
+  .bu-hp-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bu-hp-tab-bar {
+    gap: 16px;
+  }
+
+  .bu-hp-search,
+  .bu-monthly-report-card {
+    max-width: 100%;
+  }
+}

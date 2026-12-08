@@ -1,0 +1,194 @@
+{
+  "vendor": {
+    "id": "VEN-00248",
+    "name": "UrbanPlay Sports",
+    "initials": "US",
+    "status": "Active",
+    "category": "Turf / Sports",
+    "location": "Bengaluru, Karnataka",
+    "contactPerson": "Arjun Mehta",
+    "role": "Owner & managing director"
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "category": "Legal documents",
+      "title": "Business registration",
+      "filename": "Certificate_of_incorporation.pdf",
+      "fileType": "PDF",
+      "fileSize": "1.2 MB",
+      "date": "12 Jan 2026",
+      "status": "Verified",
+      "uploadedBy": "Arjun Mehta",
+      "uploadedOn": "12 Jan 2026, 11:30 AM",
+      "fileUrl": "/sample-trade-license.pdf",
+      "checks": {
+        "readable": true,
+        "detailsMatch": true,
+        "validity": true
+      },
+      "notes": "Incorporation verified with MCA portal records.",
+      "docDetails": {
+        "authority": "GOVERNMENT OF INDIA",
+        "subAuthority": "Ministry of Corporate Affairs - Central Registration Centre",
+        "heading": "CERTIFICATE OF INCORPORATION",
+        "subHeading": "[Pursuant to sub-section (2) of section 7 and sub-section (1) of section 8 of Companies Act, 2013]",
+        "refNo": "CIN: U74999KA2021PTC145892",
+        "entityName": "UrbanPlay Sports Private Limited",
+        "address": "No. 42, 80 Feet Road, Indiranagar, Bengaluru, Karnataka - 560038",
+        "description": "I hereby certify that UrbanPlay Sports Private Limited is incorporated under the Companies Act, 2013 and that the company is limited by shares.",
+        "dates": "Incorporation Date: 12 Jan 2021"
+      }
+    },
+    {
+      "id": "doc-2",
+      "category": "Legal documents",
+      "title": "Business PAN",
+      "filename": "UrbanPlay_PAN.pdf",
+      "fileType": "PDF",
+      "fileSize": "420 KB",
+      "date": "12 Jan 2026",
+      "status": "Verified",
+      "uploadedBy": "Arjun Mehta",
+      "uploadedOn": "12 Jan 2026, 11:35 AM",
+      "fileUrl": "/sample-trade-license.pdf",
+      "checks": {
+        "readable": true,
+        "detailsMatch": true,
+        "validity": true
+      },
+      "notes": "PAN verified against NSDL database.",
+      "docDetails": {
+        "authority": "INCOME TAX DEPARTMENT",
+        "subAuthority": "Government of India",
+        "heading": "PERMANENT ACCOUNT NUMBER CARD",
+        "subHeading": "Form 49A - Entity Assessment Verification",
+        "refNo": "PAN: AAACU9284M",
+        "entityName": "UrbanPlay Sports Private Limited",
+        "address": "Indiranagar, Bengaluru, Karnataka - 560038",
+        "description": "Tax Identification Number registered with Central Board of Direct Taxes for commercial entity operations.",
+        "dates": "Allotment Date: 15 Feb 2021"
+      }
+    },
+    {
+      "id": "doc-3",
+      "category": "Business documents",
+      "title": "GST certificate",
+      "filename": "GST_registration.pdf",
+      "fileType": "PDF",
+      "fileSize": "845 KB",
+      "date": "12 Jan 2026",
+      "status": "Verified",
+      "uploadedBy": "Arjun Mehta",
+      "uploadedOn": "12 Jan 2026, 11:40 AM",
+      "fileUrl": "/sample-trade-license.pdf",
+      "checks": {
+        "readable": true,
+        "detailsMatch": true,
+        "validity": true
+      },
+      "notes": "GSTIN active and filed up to current quarter.",
+      "docDetails": {
+        "authority": "GOODS AND SERVICES TAX NETWORK",
+        "subAuthority": "Government of Karnataka & India",
+        "heading": "REGISTRATION CERTIFICATE",
+        "subHeading": "Form GST REG-06 [See Rule 10(1)]",
+        "refNo": "GSTIN: 29AAACU9284M1Z5",
+        "entityName": "UrbanPlay Sports Private Limited",
+        "address": "No. 42, 80 Feet Road, Indiranagar, Bengaluru, Karnataka - 560038",
+        "description": "Taxpayer Type: Regular Taxpayer registered under Karnataka Goods and Services Tax Act, 2017.",
+        "dates": "Registration Date: 01 Mar 2021"
+      }
+    },
+    {
+      "id": "doc-4",
+      "category": "Business documents",
+      "title": "Trade license",
+      "filename": "Trade_license_2026.pdf",
+      "fileType": "PDF",
+      "fileSize": "1.4 MB",
+      "date": "24 Oct 2026",
+      "status": "Pending",
+      "uploadedBy": "Arjun Mehta",
+      "uploadedOn": "24 Oct 2026, 09:18 AM",
+      "fileUrl": "/sample-trade-license.pdf",
+      "checks": {
+        "readable": true,
+        "detailsMatch": true,
+        "validity": true
+      },
+      "notes": "",
+      "docDetails": {
+        "authority": "BRUHAT BENGALURU MAHANAGARA PALIKE",
+        "subAuthority": "Health Department - Government of Karnataka",
+        "heading": "TRADE LICENSE",
+        "subHeading": "Financial year 2026-2027",
+        "refNo": "License No: BBMP/TL/2026/04821",
+        "entityName": "UrbanPlay Sports Private Limited",
+        "address": "No. 42, 80 Feet Road, Indiranagar, Bengaluru, Karnataka - 560038",
+        "description": "Nature of trade: Sports & recreational facilities",
+        "dates": "Issued on: 01 Apr 2026      Valid till: 31 Mar 2027"
+      }
+    },
+    {
+      "id": "doc-5",
+      "category": "Business documents",
+      "title": "Address proof",
+      "filename": "Utility_bill_Sep2026.pdf",
+      "fileType": "PDF",
+      "fileSize": "682 KB",
+      "date": "23 Oct 2026",
+      "status": "Rejected",
+      "uploadedBy": "Arjun Mehta",
+      "uploadedOn": "23 Oct 2026, 04:15 PM",
+      "fileUrl": "/sample-trade-license.pdf",
+      "checks": {
+        "readable": false,
+        "detailsMatch": false,
+        "validity": false
+      },
+      "notes": "The uploaded bill is not legible. A replacement was requested on 24 Oct 2026.",
+      "docDetails": {
+        "authority": "BANGALORE ELECTRICITY SUPPLY CO. (BESCOM)",
+        "subAuthority": "Government of Karnataka Undertaking",
+        "heading": "ELECTRICITY UTILITY BILL",
+        "subHeading": "Commercial Power Connection Invoice",
+        "refNo": "Account ID: BESCOM-RR-99482103",
+        "entityName": "UrbanPlay Sports Premises",
+        "address": "No. 42, 80 Feet Road, Indiranagar, Bengaluru, Karnataka - 560038",
+        "description": "Commercial Electricity Connection Tariff LT-3. Billed unit consumption for premises.",
+        "dates": "Billing Period: 15 Sep 2026 - 15 Oct 2026"
+      }
+    },
+    {
+      "id": "doc-6",
+      "category": "Identity documents",
+      "title": "Authorized signatory ID",
+      "filename": "Arjun_Mehta_ID.pdf",
+      "fileType": "PDF",
+      "fileSize": "954 KB",
+      "date": "24 Oct 2026",
+      "status": "Pending",
+      "uploadedBy": "Arjun Mehta",
+      "uploadedOn": "24 Oct 2026, 09:22 AM",
+      "fileUrl": "/sample-trade-license.pdf",
+      "checks": {
+        "readable": true,
+        "detailsMatch": true,
+        "validity": true
+      },
+      "notes": "",
+      "docDetails": {
+        "authority": "UNIQUE IDENTIFICATION AUTHORITY OF INDIA",
+        "subAuthority": "Government of India",
+        "heading": "IDENTITY VERIFICATION CARD",
+        "subHeading": "Authorized Signatory Proof Document",
+        "refNo": "ID No: XXXX-XXXX-4912",
+        "entityName": "Arjun Mehta (Managing Director)",
+        "address": "No. 42, 80 Feet Road, Indiranagar, Bengaluru, Karnataka - 560038",
+        "description": "Designation: Owner & Managing Director. Specimen identity verification for corporate management.",
+        "dates": "Issued Date: 18 Jun 2018"
+      }
+    }
+  ]
+}

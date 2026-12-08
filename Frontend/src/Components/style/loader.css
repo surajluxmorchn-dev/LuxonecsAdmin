@@ -1,0 +1,14 @@
+.coupon-loader {
+  width: 38px;
+  height: 38px;
+  border: 4px solid #d1e7df;
+  border-top-color: #08735d;
+  border-radius: 50%;
+  animation: couponSpin 0.8s linear infinite;
+}
+
+@keyframes couponSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,244 @@
+.admin-settings-page {
+  --text-primary: #172b24;
+  --text-secondary: #52635b;
+  --text-muted: #6b7280;
+  --bg-surface: #fff;
+  --bg-muted: #f3f6f4;
+  --bg-subtle: #f8faf9;
+  --bg-info: #eff8f5;
+  --border: #e2e9e5;
+  --border-strong: #cbd5d0;
+  --border-info: #cde5da;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --blue-badge: #126a56;
+  --test-bg: #fff8df;
+  --test-text: #755c17;
+  --danger: #b42318;
+  --success: #087a55;
+  --toggle-off: #aab4ae;
+  --toggle-on: #087a55;
+  min-height: 100%;
+  padding: clamp(20px, 3vw, 36px);
+  background: #f5faf7;
+  color: var(--text-primary);
+}
+
+.admin-settings-heading,
+.settings-section-heading {
+  margin-bottom: 20px;
+}
+
+.admin-settings-eyebrow {
+  margin: 0 0 8px;
+  color: #64756b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.admin-settings-heading h1,
+.settings-section-heading h2 {
+  margin: 0;
+  color: #173c2b;
+}
+
+.admin-settings-heading h1 {
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+.admin-settings-heading > p:last-child,
+.settings-section-heading p {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.admin-settings-tabs,
+.payment-settings-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.admin-settings-tabs button,
+.payment-settings-tabs button {
+  min-height: 42px;
+  padding: 0 14px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.admin-settings-tabs button.is-active,
+.payment-settings-tabs button.is-active {
+  border-bottom-color: #087a55;
+  color: #075d4b;
+}
+
+.admin-settings-page .notification-settings {
+  display: grid;
+  gap: 18px;
+}
+
+.admin-settings-page .notification-settings .page-header h1 {
+  margin: 0;
+  color: #173c2b;
+  font-size: 24px;
+}
+
+.admin-settings-page .notification-settings .page-header p {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+}
+
+.payment-settings {
+  display: grid;
+  gap: 16px;
+}
+
+.payment-settings .info-banner {
+  margin-bottom: 2px;
+}
+
+.payment-settings .tab-content {
+  display: grid;
+  gap: 16px;
+}
+
+.payment-settings .card {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  box-shadow: 0 5px 18px rgb(27 68 47 / 4%);
+}
+
+.payment-settings h2,
+.payment-settings h3 {
+  color: var(--text-primary);
+}
+
+.payment-settings .btn,
+.payment-settings .btn-primary,
+.payment-settings .btn-secondary {
+  min-height: 36px;
+  padding: 7px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.payment-settings .btn-primary {
+  border-color: #075d4b;
+  background: #075d4b;
+  color: #fff;
+}
+
+.payment-settings .text-input,
+.payment-settings .select-input,
+.payment-settings select {
+  min-height: 36px;
+  padding: 6px 9px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.payment-settings .field-group {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.payment-settings .field-label {
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.payment-settings .pill-badge {
+  display: inline-flex;
+  padding: 4px 9px;
+  border: 1px solid #cde5da;
+  border-radius: 999px;
+  background: #eff8f5;
+  color: #075d4b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.payment-settings .toggle-switch {
+  display: inline-flex;
+  width: 40px;
+  height: 22px;
+  align-items: center;
+  border-radius: 999px;
+  background: var(--toggle-off);
+  cursor: pointer;
+}
+
+.payment-settings .toggle-switch:has(input:checked) {
+  background: var(--toggle-on);
+}
+
+.payment-settings .toggle-switch input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.payment-settings .toggle-slider {
+  width: 16px;
+  height: 16px;
+  margin-left: 3px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+.payment-settings .toggle-switch:has(input:checked) .toggle-slider {
+  transform: translateX(18px);
+}
+
+.payment-settings .data-table,
+.payment-settings .tax-table,
+.payment-settings .currency-table {
+  width: 100%;
+}
+
+.payment-settings .table-wrapper,
+.payment-settings .currency-table-wrap,
+.payment-settings .tax-table-wrap {
+  overflow-x: auto;
+}
+
+@media (max-width: 640px) {
+  .admin-settings-page {
+    padding: 18px 14px;
+  }
+
+  .admin-settings-tabs,
+  .payment-settings-tabs {
+    overflow-x: auto;
+  }
+
+  .admin-settings-tabs button,
+  .payment-settings-tabs button {
+    flex-shrink: 0;
+    padding: 0 10px;
+    font-size: 13px;
+  }
+
+  .payment-settings .card {
+    padding: 14px;
+  }
+}

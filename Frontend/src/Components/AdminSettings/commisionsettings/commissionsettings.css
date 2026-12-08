@@ -1,0 +1,867 @@
+.commission-settings {
+  min-width: 0;
+  min-height: 100vh;
+  padding: 18px clamp(14px, 2vw, 26px) 28px;
+  background: #fff;
+  color: #233d35;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.commission-page-heading h1 {
+  margin: 0;
+  color: #12392e;
+  font-size: 28px;
+  letter-spacing: -.5px;
+}
+
+.commission-page-heading p {
+  margin: 2px 0 12px;
+  color: #708179;
+  font-size: 13px;
+}
+
+.commission-tabs {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #cbd4d0;
+}
+
+.commission-tabs button {
+  position: relative;
+  padding: 8px 0 7px;
+  border: 0;
+  background: transparent;
+  color: #4c5d56;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.commission-tabs button.active {
+  color: #075d4b;
+}
+
+.commission-tabs button.active::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 3px;
+  background: #087763;
+  content: "";
+}
+
+.commission-priority-note {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 10px;
+  margin: 17px 0 11px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  background: #e8f0fb;
+  color: #586e70;
+  font-size: 12px;
+}
+
+.commission-priority-note svg {
+  flex: 0 0 auto;
+  color: #536a74;
+}
+
+.commission-notice,
+.commission-error {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 8px 0;
+  font-size: 12px;
+}
+
+.commission-notice {
+  color: #08765e;
+}
+
+.commission-error {
+  color: #b33a32;
+}
+
+.commission-summary-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.commission-summary-card {
+  position: relative;
+  display: block;
+  min-width: 0;
+  min-height: 88px;
+  padding: 12px 14px;
+  border: 1px solid #d5d9e8;
+  border-radius: 14px;
+  background: #fff;
+  color: #1d2925;
+  text-align: left;
+}
+
+.commission-summary-card-button {
+  width: 100%;
+  cursor: pointer;
+  transition: box-shadow 140ms ease, transform 140ms ease;
+}
+
+.commission-summary-card-button:hover {
+  box-shadow: 0 5px 15px rgb(23 75 58 / 10%);
+  transform: translateY(-1px);
+}
+
+.commission-summary-card p {
+  margin: 0 24px 6px 0;
+  color: #293a33;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.commission-summary-card strong {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 20px;
+  line-height: 1.05;
+}
+
+.commission-summary-card small {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #728078;
+  font-size: 10px;
+}
+
+.commission-summary-card small.trend-up {
+  color: #08745d;
+}
+
+.commission-summary-card small.trend-down {
+  color: #ba554e;
+}
+
+.commission-summary-card small.schedule-upcoming {
+  color: #63766e;
+}
+
+.commission-summary-card small.schedule-empty {
+  color: #84918b;
+}
+
+.summary-card-dot {
+  position: absolute;
+  top: 11px;
+  right: 10px;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+
+.dot-purple { background: #9c9ee9; }
+.dot-red { background: #dc655f; }
+.dot-green { background: #12a36e; }
+
+.commission-analytics-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(280px, .95fr);
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.commission-panel {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #d4dfd9;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgb(34 62 49 / 4%);
+}
+
+.commission-panel-heading,
+.commission-section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.commission-panel-heading h2,
+.commission-section-heading h2 {
+  margin: 0;
+  color: #253b32;
+  font-size: 14px;
+}
+
+.commission-panel-heading p,
+.commission-section-heading p {
+  margin: 4px 0 0;
+  color: #87918c;
+  font-size: 10px;
+}
+
+.commission-chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #3e4c45;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.commission-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.commission-chart-legend i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.legend-vendor { background: #45d843; }
+.legend-global { background: #b86066; }
+
+.commission-date-filter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 8px 0 0;
+}
+
+.commission-date-filter label,
+.commission-history-filters label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #75827b;
+  font-size: 10px;
+}
+
+.commission-date-filter input,
+.commission-history-filters input,
+.commission-history-filters select {
+  min-width: 0;
+  height: 30px;
+  padding: 0 7px;
+  border: 1px solid #dce5e0;
+  border-radius: 6px;
+  background: #fff;
+  color: #40544a;
+  font: inherit;
+}
+
+.commission-chart-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.commission-line-chart {
+  display: block;
+  width: 100%;
+  min-width: 450px;
+  height: 225px;
+  overflow: visible;
+}
+
+.chart-grid-line {
+  stroke: #e4e9e6;
+  stroke-width: 1;
+}
+
+.chart-axis-line {
+  stroke: #7d8983;
+  stroke-width: 1.2;
+}
+
+.chart-axis-label {
+  fill: #58655e;
+  font-size: 10px;
+}
+
+.chart-line {
+  fill: none;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart-line-vendor { stroke: #50d947; }
+.chart-line-global { stroke: #ba696d; }
+
+.chart-point {
+  stroke-width: 1.5;
+  cursor: help;
+}
+
+.chart-point-vendor {
+  fill: #fff;
+  stroke: #42cf38;
+}
+
+.chart-point-global {
+  fill: #fff;
+  stroke: #b95e64;
+}
+
+.commission-vendors-panel {
+  min-height: 250px;
+}
+
+.commission-vendor-bars {
+  display: grid;
+  gap: 13px;
+  margin-top: 16px;
+}
+
+.commission-vendor-bar-row {
+  display: grid;
+  grid-template-columns: minmax(80px, 105px) minmax(50px, 1fr) 48px;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #53625b;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.commission-vendor-bar-row:hover .commission-vendor-name {
+  color: #08765e;
+  text-decoration: underline;
+}
+
+.commission-vendor-name {
+  overflow: hidden;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.commission-vendor-bar-track {
+  display: block;
+  height: 14px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #eef3f1;
+}
+
+.commission-vendor-bar-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #3484d6;
+}
+
+.commission-vendor-bar-row strong {
+  color: #35433d;
+  font-size: 10px;
+  text-align: right;
+}
+
+.global-commission-form {
+  padding: 17px;
+  border: 1px solid #d4dfd9;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.global-commission-form h2 {
+  margin: 0 0 15px;
+  color: #1e342b;
+  font-size: 18px;
+}
+
+.global-form-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.global-form-grid > label,
+.commission-selection-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  color: #74827b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.global-form-grid select,
+.commission-value-input,
+.commission-date-input {
+  display: flex;
+  width: 100%;
+  height: 48px;
+  align-items: center;
+  border: 1px solid #cbd5d0;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.global-form-grid select {
+  padding: 0 12px;
+  color: #4c5a53;
+  font-size: 14px;
+}
+
+.commission-value-input input,
+.commission-date-input input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 12px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #4c5a53;
+  font-size: 14px;
+}
+
+.commission-value-input span {
+  padding: 0 11px;
+  color: #607068;
+  font-size: 14px;
+}
+
+.commission-date-input {
+  padding-right: 10px;
+  color: #73827a;
+}
+
+.commission-date-input svg {
+  flex: 0 0 auto;
+}
+
+.commission-selection-field {
+  max-width: 520px;
+  margin-top: 15px;
+}
+
+.commission-selection-field select {
+  min-height: 78px;
+  padding: 7px 10px;
+  border: 1px solid #cbd5d0;
+  border-radius: 8px;
+  background: #fff;
+  color: #4c5a53;
+}
+
+.commission-selection-field small {
+  color: #87928c;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.commission-preview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f0f8f4;
+  color: #51645a;
+  font-size: 11px;
+}
+
+.commission-preview strong {
+  color: #1e4537;
+  font-size: 12px;
+}
+
+.commission-preview b {
+  color: #076451;
+}
+
+.commission-form-hint {
+  margin: 12px 0 4px;
+  color: #84918a;
+  font-size: 11px;
+}
+
+.commission-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  color: #89958e;
+  font-size: 11px;
+}
+
+.commission-form-footer > div,
+.commission-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.commission-button {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 15px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.commission-button-primary {
+  border-color: #00584e;
+  background: #00584e;
+  color: #fff;
+}
+
+.commission-button-primary:hover {
+  background: #00483f;
+}
+
+.commission-button-secondary {
+  border-color: #c9d4ce;
+  background: #fff;
+  color: #42564b;
+}
+
+.commission-button-secondary:hover {
+  background: #f2f8f4;
+}
+
+.commission-section-heading {
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.commission-section-heading h2 {
+  font-size: 18px;
+}
+
+.commission-section-heading p {
+  font-size: 12px;
+}
+
+.commission-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.commission-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #47574f;
+  font-size: 12px;
+  text-align: left;
+}
+
+.commission-table th {
+  padding: 11px 10px;
+  background: #f0f5f2;
+  color: #40564b;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.commission-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e8eeea;
+  vertical-align: middle;
+}
+
+.commission-table td:first-child strong,
+.commission-table td:first-child small {
+  display: block;
+}
+
+.commission-table td:first-child small {
+  margin-top: 3px;
+  color: #89958e;
+  font-size: 10px;
+}
+
+.commission-status {
+  display: inline-flex;
+  min-width: 72px;
+  justify-content: center;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #e0f6ec;
+  color: #08765e;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.status-inactive,
+.status-completed {
+  background: #edf1ef;
+  color: #65756c;
+}
+
+.status-scheduled {
+  background: #e8f0fb;
+  color: #42658a;
+}
+
+.status-overdue {
+  background: #fff0dc;
+  color: #a76b16;
+}
+
+.commission-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.commission-row-actions button {
+  display: inline-flex;
+  min-height: 30px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 8px;
+  border: 1px solid #dce5e0;
+  border-radius: 6px;
+  background: #fff;
+  color: #31574a;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.commission-row-actions button:hover {
+  background: #eff8f3;
+}
+
+.commission-history-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.commission-history-filters label {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+}
+
+.commission-history-filters input,
+.commission-history-filters select {
+  width: 100%;
+  height: 37px;
+  padding: 0 9px;
+  border: 1px solid #dce5e0;
+  border-radius: 7px;
+  color: #40544a;
+  font-size: 11px;
+}
+
+.commission-history-table {
+  min-width: 950px;
+}
+
+.commission-empty {
+  padding: 28px 14px;
+  color: #78877f;
+  font-size: 12px;
+  text-align: center;
+}
+
+.commission-modal-backdrop {
+  position: fixed;
+  z-index: 3000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgb(18 43 34 / 42%);
+}
+
+.commission-modal {
+  width: min(100%, 480px);
+  max-height: min(90vh, 720px);
+  overflow: auto;
+  padding: 18px;
+  border: 1px solid #dce5e0;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 18px 60px rgb(16 46 34 / 22%);
+}
+
+.commission-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.commission-modal-header h2 {
+  margin: 0;
+  color: #173c30;
+  font-size: 18px;
+}
+
+.commission-icon-button {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #65756c;
+  cursor: pointer;
+}
+
+.commission-icon-button:hover {
+  background: #f0f6f2;
+}
+
+.commission-modal-form {
+  display: grid;
+  gap: 12px;
+}
+
+.commission-modal-form label {
+  display: grid;
+  gap: 6px;
+  color: #51635a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.commission-modal-form input,
+.commission-modal-form select {
+  width: 100%;
+  height: 39px;
+  padding: 0 10px;
+  border: 1px solid #d6e0da;
+  border-radius: 7px;
+  background: #fff;
+  color: #40544a;
+  font-size: 12px;
+}
+
+.commission-modal-actions {
+  justify-content: flex-end;
+  margin-top: 5px;
+}
+
+.vendor-commission-details {
+  display: grid;
+  gap: 0;
+}
+
+.vendor-commission-details p {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 0;
+  padding: 11px 0;
+  border-bottom: 1px solid #e9efeb;
+  color: #738078;
+  font-size: 12px;
+}
+
+.vendor-commission-details strong {
+  color: #30483c;
+  text-align: right;
+}
+
+.commission-demo-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 2px 0;
+  color: #8a9690;
+  font-size: 10px;
+}
+
+.commission-settings button:focus-visible,
+.commission-settings input:focus-visible,
+.commission-settings select:focus-visible {
+  outline: 2px solid #07816b;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .commission-summary-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .commission-analytics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .commission-settings {
+    padding: 16px 12px 24px;
+  }
+  .commission-tabs {
+    gap: 14px;
+    overflow-x: auto;
+  }
+  .commission-tabs button {
+    font-size: 12px;
+  }
+  .commission-summary-cards {
+    gap: 8px;
+  }
+  .commission-summary-card {
+    min-height: 82px;
+    padding: 10px;
+  }
+  .commission-panel-heading,
+  .commission-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .commission-chart-legend {
+    flex-wrap: wrap;
+  }
+  .commission-date-filter {
+    justify-content: flex-start;
+  }
+  .global-form-grid,
+  .commission-history-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .commission-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .commission-form-footer > div {
+    justify-content: flex-end;
+  }
+  .commission-preview {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 390px) {
+  .commission-summary-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,60 @@
+.doc-details-card {
+  background-color: #ffffff;
+  padding: 18px 22px 20px;
+  border-left: 1px solid #e2e8f0;
+  width: 260px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+@media (max-width: 900px) {
+  .doc-details-card {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid #e2e8f0;
+  }
+}
+
+.doc-details-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 18px 0;
+  line-height: 1.4;
+}
+
+.doc-details-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.doc-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  line-height: 1.5;
+}
+
+.detail-label {
+  font-size: 11.5px;
+  color: #94a3b8;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.detail-value {
+  font-size: 13.5px;
+  color: #1e293b;
+  font-weight: 500;
+  word-break: break-word;
+  line-height: 1.5;
+}
+
+.detail-value.value-filename {
+  font-size: 13px;
+  color: #334155;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

@@ -1,0 +1,94 @@
+{
+  "page": {
+    "title": "Payment Settings",
+    "subtitle": "Payment gateway credentials, tax rates, and currencies.",
+    "defaultLastUpdated": "21 Oct 2026",
+    "updatedBy": "Admin"
+  },
+  "tabs": [
+    { "id": "gateways", "label": "Payment Gateways" },
+    { "id": "tax-rates", "label": "Tax Rates" },
+    { "id": "currencies", "label": "Currencies" }
+  ],
+  "infoMessages": {
+    "gateways": "Credentials are encrypted. Secret keys are hidden after saving and can only be replaced.",
+    "tax-rates": "Tax rates are applied at checkout based on the customer's billing or shipping location.",
+    "currencies": "Configure your store's primary settlement currency and accepted Razorpay checkout currencies."
+  },
+  "availableCurrencies": [
+    { "code": "INR", "name": "Indian Rupee", "symbol": "₹", "defaultRate": 1 },
+    { "code": "USD", "name": "US Dollar", "symbol": "$", "defaultRate": 0.0119 },
+    { "code": "EUR", "name": "Euro", "symbol": "€", "defaultRate": 0.011 },
+    { "code": "GBP", "name": "British Pound", "symbol": "£", "defaultRate": 0.0094 },
+    { "code": "AED", "name": "UAE Dirham", "symbol": "د.إ", "defaultRate": 0.0437 },
+    { "code": "SGD", "name": "Singapore Dollar", "symbol": "S$", "defaultRate": 0.016 },
+    { "code": "AUD", "name": "Australian Dollar", "symbol": "A$", "defaultRate": 0.0182 }
+  ],
+  "initialSettings": {
+    "razorpay": {
+      "name": "Razorpay",
+      "description": "Cards, UPI, Netbanking",
+      "shortCode": "R",
+      "enabled": true,
+      "connected": true,
+      "mode": "live",
+      "webhookUrl": "https://yourstore.com/webhooks/razorpay",
+      "credentials": {
+        "live": {
+          "keyId": "rzp_live_8fKdfkfkewhfbrh",
+          "keySecretMasked": "................Tf2a",
+          "keySecretDraft": null,
+          "webhookSecretMasked": "................9c1e",
+          "webhookSecretDraft": null
+        },
+        "test": {
+          "keyId": "rzp_test_4xMnpqrstuvwx9z",
+          "keySecretMasked": "................8k4m",
+          "keySecretDraft": null,
+          "webhookSecretMasked": "................3b7q",
+          "webhookSecretDraft": null
+        }
+      }
+    },
+    "taxSettings": {
+      "autoCalculate": true,
+      "pricesIncludeTax": false,
+      "rates": [
+        {
+          "id": "tax-in-gst-18",
+          "name": "Standard GST",
+          "region": "India (IN)",
+          "rate": 18,
+          "inclusive": false,
+          "enabled": true
+        },
+        {
+          "id": "tax-in-gst-5",
+          "name": "Reduced GST",
+          "region": "India (IN)",
+          "rate": 5,
+          "inclusive": true,
+          "enabled": true
+        },
+        {
+          "id": "tax-zero",
+          "name": "Zero-rated Exports",
+          "region": "International",
+          "rate": 0,
+          "inclusive": false,
+          "enabled": false
+        }
+      ]
+    },
+    "currencySettings": {
+      "primaryCurrency": "INR",
+      "autoConvert": true,
+      "currencies": [
+        { "code": "INR", "name": "Indian Rupee", "symbol": "₹", "rate": 1, "enabled": true },
+        { "code": "USD", "name": "US Dollar", "symbol": "$", "rate": 0.0119, "enabled": true },
+        { "code": "EUR", "name": "Euro", "symbol": "€", "rate": 0.011, "enabled": false },
+        { "code": "GBP", "name": "British Pound", "symbol": "£", "rate": 0.0094, "enabled": false }
+      ]
+    }
+  }
+}

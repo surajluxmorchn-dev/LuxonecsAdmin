@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "commissionEarned": {
+      "amount": 3860000,
+      "changePercent": 8.2,
+      "comparisonMonth": "Sep"
+    },
+    "averageEffectiveRate": {
+      "rate": 9.4,
+      "changePercentagePoints": -0.3,
+      "comparisonMonth": "Sep"
+    },
+    "activeVendorRules": {
+      "count": 3,
+      "changeCount": 2
+    }
+  },
+  "commissionByRuleType": [
+    { "date": "2026-01-01", "vendorSpecific": 2000000, "global": 1800000 },
+    { "date": "2026-02-01", "vendorSpecific": 1400000, "global": 3600000 },
+    { "date": "2026-03-01", "vendorSpecific": 4000000, "global": 1700000 },
+    { "date": "2026-04-01", "vendorSpecific": 600000, "global": 1600000 },
+    { "date": "2026-05-01", "vendorSpecific": 300000, "global": 2300000 },
+    { "date": "2026-06-01", "vendorSpecific": 3500000, "global": 3500000 },
+    { "date": "2026-07-01", "vendorSpecific": 2300000, "global": 1500000 },
+    { "date": "2026-08-01", "vendorSpecific": 1300000, "global": 700000 },
+    { "date": "2026-09-01", "vendorSpecific": 800000, "global": 1100000 },
+    { "date": "2026-10-01", "vendorSpecific": 3300000, "global": 600000 },
+    { "date": "2026-11-01", "vendorSpecific": 2600000, "global": 900000 },
+    { "date": "2026-12-01", "vendorSpecific": 3200000, "global": 600000 }
+  ],
+  "topVendors": [
+    { "id": "V001", "name": "Urban Threads", "category": "Fashion", "commissionEarned": 1180000, "effectiveRate": 10 },
+    { "id": "V002", "name": "Tech Hub", "category": "Electronics", "commissionEarned": 940000, "effectiveRate": 9.5 },
+    { "id": "V003", "name": "Green Basket", "category": "Grocery", "commissionEarned": 790000, "effectiveRate": 8 },
+    { "id": "V004", "name": "Spice Market", "category": "Food", "commissionEarned": 610000, "effectiveRate": 7.5 },
+    { "id": "V005", "name": "Nova Mart", "category": "General", "commissionEarned": 420000, "effectiveRate": 9 }
+  ],
+  "globalRule": {
+    "commissionType": "percentage",
+    "commissionValue": 10,
+    "appliesTo": "all",
+    "selectedCategories": [],
+    "selectedProducts": [],
+    "effectiveFrom": "2026-12-10"
+  },
+  "categories": ["Fashion", "Electronics", "Grocery", "Food", "General"],
+  "products": ["Apparel", "Accessories", "Devices", "Home Goods", "Fresh Produce"],
+  "vendorRules": [
+    { "id": "VR-001", "vendorId": "V001", "vendorName": "Urban Threads", "category": "Fashion", "commissionType": "percentage", "commissionValue": 10, "effectiveDate": "2026-11-01", "status": "Active" },
+    { "id": "VR-002", "vendorId": "V002", "vendorName": "Tech Hub", "category": "Electronics", "commissionType": "percentage", "commissionValue": 9.5, "effectiveDate": "2026-10-15", "status": "Active" },
+    { "id": "VR-003", "vendorId": "V003", "vendorName": "Green Basket", "category": "Grocery", "commissionType": "fixed", "commissionValue": 125, "effectiveDate": "2026-09-01", "status": "Active" },
+    { "id": "VR-004", "vendorId": "V004", "vendorName": "Spice Market", "category": "Food", "commissionType": "percentage", "commissionValue": 7.5, "effectiveDate": "2026-08-01", "status": "Inactive" }
+  ],
+  "history": [
+    { "id": "RH-001", "ruleType": "Vendor-Specific", "vendorOrCategory": "Urban Threads", "vendorId": "V001", "previousRate": "8%", "newRate": "10%", "modifiedBy": "Admin", "modifiedDate": "2026-11-01", "effectiveDate": "2026-11-15", "scheduled": true, "status": "Completed" },
+    { "id": "RH-002", "ruleType": "Category", "vendorOrCategory": "Electronics", "vendorId": "", "previousRate": "8.5%", "newRate": "9.5%", "modifiedBy": "Admin", "modifiedDate": "2026-10-12", "effectiveDate": "2026-10-15", "scheduled": false, "status": "Completed" },
+    { "id": "RH-003", "ruleType": "Global", "vendorOrCategory": "All vendors", "vendorId": "", "previousRate": "9%", "newRate": "10%", "modifiedBy": "Admin", "modifiedDate": "2026-12-01", "effectiveDate": "2026-12-10", "scheduled": true, "status": "Scheduled" },
+    { "id": "RH-004", "ruleType": "Vendor-Specific", "vendorOrCategory": "Tech Hub", "vendorId": "V002", "previousRate": "9%", "newRate": "9.5%", "modifiedBy": "Admin", "modifiedDate": "2026-12-02", "effectiveDate": "2026-12-20", "scheduled": true, "status": "Scheduled" },
+    { "id": "RH-005", "ruleType": "Global", "vendorOrCategory": "All vendors", "vendorId": "", "previousRate": "8%", "newRate": "9%", "modifiedBy": "Admin", "modifiedDate": "2026-10-20", "effectiveDate": "2026-11-01", "scheduled": true, "status": "Completed" }
+  ]
+}

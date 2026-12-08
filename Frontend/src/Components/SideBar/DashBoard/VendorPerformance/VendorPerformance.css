@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Vendor Performance Dashboard Main Container
+   ========================================================================== */
+
+.vp-container {
+  display: flex;
+  position: relative;
+  min-height: calc(100vh - 50px);
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Left green accent line seen on page */
+.vp-left-accent {
+  width: 5px;
+  background-color: #143d2b;
+  flex-shrink: 0;
+}
+
+.vp-inner-wrapper {
+  flex: 1;
+  padding: 24px 36px 48px 36px;
+  max-width: 1400px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Middle Section: Chart and Rating Breakdown */
+.vp-middle-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 16px;
+}
+
+/* Vendor Leaderboard Section */
+.vp-bottom-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Empty filter state */
+.vp-no-results {
+  text-align: center;
+  padding: 16px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.vp-reset-btn {
+  margin-top: 8px;
+  padding: 6px 16px;
+  font-size: 12.5px;
+  font-weight: 600;
+  background-color: #1b4332;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.vp-reset-btn:hover {
+  background-color: #143d2b;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1080px) {
+  .vp-middle-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .vp-inner-wrapper {
+    padding: 16px;
+  }
+}

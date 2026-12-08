@@ -1,0 +1,166 @@
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid #e6e7f0;
+    border-radius: 15px;
+    background: #fff;
+}
+
+.table-wrap table {
+    width: 100%;
+    min-width: 570px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: #24253a;
+    text-align: left;
+    font-size: 13px;
+}
+
+.table-wrap thead {
+    background: #cfe9df;
+}
+
+.table-wrap th {
+    padding: 15px 13px;
+    border-bottom: 2px solid #075b4b;
+    border-right: 1px solid #d5d9e3;
+    color: #073f36;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table-wrap th:last-child {
+    border-right: 0;
+}
+
+.table-wrap th:nth-child(1) {
+    width: 28%;
+}
+
+.table-wrap th:nth-child(2) {
+    width: 17%;
+}
+
+.table-wrap th:nth-child(3) {
+    width: 14%;
+}
+
+.table-wrap th:nth-child(4) {
+    width: 23%;
+}
+
+.table-wrap th:nth-child(5) {
+    width: 18%;
+}
+
+.table-wrap td {
+    padding: 17px 13px;
+    border-bottom: 1px solid #ececf3;
+    border-right: 1px solid #dfe2e9;
+    color: #292a3c;
+    font-size: 13px;
+    line-height: 1.4;
+    vertical-align: middle;
+}
+
+.table-wrap td:last-child {
+    border-right: 0;
+}
+
+.table-wrap tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.table-wrap tbody tr[tabindex="0"] {
+    cursor: pointer;
+}
+
+.table-wrap tbody tr[tabindex="0"]:hover,
+.table-wrap tbody tr[tabindex="0"].is-editing {
+    background: #f8f8fc;
+}
+
+.table-wrap tbody tr[tabindex="0"]:focus-visible {
+    outline: 2px solid #075b4b;
+    outline-offset: -2px;
+}
+
+.table-wrap td:first-child {
+    overflow-wrap: anywhere;
+}
+
+.table-wrap td strong {
+    display: block;
+    color: #292a3c;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.table-wrap .code {
+    display: block;
+    margin-top: 2px;
+    color: #5a5a85;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.table-wrap .type {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.table-wrap .type.percentage {
+    color: #7c3aed;
+}
+
+.table-wrap .type.flat-amount {
+    color: #2563eb;
+}
+
+.table-wrap .dates {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.table-wrap .status {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.table-wrap .status.active {
+    color: #16834a;
+}
+
+.table-wrap .status.scheduled {
+    color: #4f46e5;
+}
+
+.table-wrap .status.inactive {
+    color: #dc2626;
+}
+
+.table-wrap .empty {
+    padding: 40px;
+    color: #74778a;
+    text-align: center;
+}
+
+@media (max-width: 560px) {
+    .table-wrap table {
+        min-width: 540px;
+    }
+
+    .table-wrap th,
+    .table-wrap td {
+        padding-right: 9px;
+        padding-left: 9px;
+        font-size: 12px;
+    }
+
+    .table-wrap .code,
+    .table-wrap .type,
+    .table-wrap .dates,
+    .table-wrap .status {
+        font-size: 12px;
+    }
+}

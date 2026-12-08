@@ -1,0 +1,43 @@
+:root {
+    --reference-font: Arial, Helvetica, sans-serif;
+    font-synthesis: none
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #eff7f3;
+    color: #24253a;
+    font-family: var(--reference-font);
+    font-size: 14px
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit
+}
+
+button,
+select {
+    cursor: pointer
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #5369a0;
+    outline-offset: 2px
+}
+
+input,
+select,
+textarea,
+button {
+    font-family: var(--reference-font)
+}

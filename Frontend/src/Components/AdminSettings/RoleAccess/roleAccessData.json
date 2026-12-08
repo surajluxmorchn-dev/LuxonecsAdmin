@@ -1,0 +1,57 @@
+{
+  "modules": [
+    "User Management",
+    "Vendor Management",
+    "Booking Management",
+    "Payments & Refunds",
+    "Analytics & Reports",
+    "Security Settings"
+  ],
+  "roles": [
+    { "id": "role-super-admin", "name": "Super Admin", "permissions": [true, true, true, true, true, true] },
+    { "id": "role-admin", "name": "Admin", "permissions": [true, true, true, true, true, true] },
+    { "id": "role-manager", "name": "Manager", "permissions": [true, true, true, false, true, false] },
+    { "id": "role-editor", "name": "Editor", "permissions": [true, true, false, false, true, false] },
+    { "id": "role-viewer", "name": "Viewer", "permissions": [true, false, false, false, true, false] }
+  ],
+  "permissionGroups": [
+    { "module": "Dashboard", "features": ["View Dashboard"] },
+    { "module": "User Management", "features": ["View Users", "Create Users", "Edit Users", "Delete Users"] },
+    { "module": "Roles & Permissions", "features": ["View Roles", "Create Roles", "Edit Roles", "Delete Roles"] },
+    { "module": "Projects", "features": ["View Projects", "Create Projects", "Edit Projects", "Delete Projects"] },
+    { "module": "Reports", "features": ["View Reports", "Export Reports"] },
+    { "module": "Settings", "features": ["View Settings", "Manage Settings"] }
+  ],
+  "permissionProfiles": {
+    "super admin": {
+      "view": "all",
+      "create": "all",
+      "edit": "all",
+      "delete": "all"
+    },
+    "admin": {
+      "view": "all",
+      "create": "all",
+      "edit": "all",
+      "delete": "all"
+    },
+    "manager": {
+      "view": "all",
+      "create": ["Create Users", "Create Projects", "Export Reports"],
+      "edit": ["Edit Users", "Edit Projects", "Manage Settings"],
+      "delete": []
+    },
+    "editor": {
+      "view": "all",
+      "create": ["Create Projects"],
+      "edit": ["Edit Projects"],
+      "delete": []
+    },
+    "viewer": {
+      "view": "all",
+      "create": [],
+      "edit": [],
+      "delete": []
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "summary": {
+    "totalVendors": 8,
+    "currentlyBlocked": 2,
+    "actionsThisMonth": 1
+  },
+  "reasonOptions": [
+    "Policy Violation",
+    "Customer Complaints",
+    "Expired Documents",
+    "Fraudulent Activity",
+    "Payment Dispute",
+    "Under Investigation",
+    "Other"
+  ],
+  "durationOptions": [
+    "24 Hours",
+    "7 Days",
+    "30 Days",
+    "90 Days",
+    "1 Year",
+    "Permanent"
+  ],
+  "vendors": [
+    {
+      "id": "VND-1001",
+      "name": "Green Arena Sports",
+      "category": "Turf and Sports",
+      "city": "Coimbatore",
+      "initials": "GA",
+      "status": "Active",
+      "activeListings": 4,
+      "currentlyBlocked": 18,
+      "actionsThisMonth": "₹34,200",
+      "pendingPayout": "₹34,200",
+      "phone": "+91 98765 43210",
+      "email": "contact@greenarenasports.com"
+    },
+    {
+      "id": "VND-1002",
+      "name": "Kickoff Hub",
+      "category": "Turf and Sports",
+      "city": "Chennai",
+      "initials": "KH",
+      "status": "Active",
+      "activeListings": 6,
+      "currentlyBlocked": 0,
+      "actionsThisMonth": "₹18,500",
+      "pendingPayout": "₹18,500",
+      "phone": "+91 98765 43211",
+      "email": "info@kickoffhub.com"
+    },
+    {
+      "id": "VND-1003",
+      "name": "Kongu Kitchen",
+      "category": "Food and Catering",
+      "city": "Erode",
+      "initials": "KK",
+      "status": "Active",
+      "activeListings": 3,
+      "currentlyBlocked": 0,
+      "actionsThisMonth": "₹12,400",
+      "pendingPayout": "₹12,400",
+      "phone": "+91 98765 43212",
+      "email": "contact@kongukitchen.com"
+    },
+    {
+      "id": "VND-1004",
+      "name": "Madurai Meals",
+      "category": "Food and Catering",
+      "city": "Madurai",
+      "initials": "GA",
+      "status": "Blocked",
+      "activeListings": 0,
+      "currentlyBlocked": 5,
+      "actionsThisMonth": "₹8,900",
+      "pendingPayout": "₹8,900",
+      "phone": "+91 98765 43213",
+      "email": "support@maduraimeals.com",
+      "blockedReason": "Customer complaints",
+      "blockedDate": "11 Oct 2026"
+    },
+    {
+      "id": "VND-1005",
+      "name": "Vaigai Live Events",
+      "category": "Event Management",
+      "city": "Madurai",
+      "initials": "VL",
+      "status": "Active",
+      "activeListings": 8,
+      "currentlyBlocked": 0,
+      "actionsThisMonth": "₹45,000",
+      "pendingPayout": "₹45,000",
+      "phone": "+91 98765 43214",
+      "email": "hello@vaigaievents.com"
+    },
+    {
+      "id": "VND-1006",
+      "name": "Trek Tamil Adventures",
+      "category": "Outdoor and Adventures",
+      "city": "Salem",
+      "initials": "TT",
+      "status": "Active",
+      "activeListings": 5,
+      "currentlyBlocked": 0,
+      "actionsThisMonth": "₹21,800",
+      "pendingPayout": "₹21,800",
+      "phone": "+91 98765 43215",
+      "email": "trek@tamiladventures.com"
+    },
+    {
+      "id": "VND-1007",
+      "name": "Smash Courts Chennai",
+      "category": "Turf and Sports",
+      "city": "Chennai",
+      "initials": "SC",
+      "status": "Blocked",
+      "activeListings": 0,
+      "currentlyBlocked": 7,
+      "actionsThisMonth": "₹15,300",
+      "pendingPayout": "₹15,300",
+      "phone": "+91 98765 43216",
+      "email": "admin@smashcourts.com",
+      "blockedReason": "Expired documents",
+      "blockedDate": "25 Sep 2026"
+    },
+    {
+      "id": "VND-1008",
+      "name": "Biryani Bay",
+      "category": "Restaurant and Catering",
+      "city": "Tirunelveli",
+      "initials": "BB",
+      "status": "Active",
+      "activeListings": 2,
+      "currentlyBlocked": 0,
+      "actionsThisMonth": "₹9,600",
+      "pendingPayout": "₹9,600",
+      "phone": "+91 98765 43217",
+      "email": "orders@biryanibay.com"
+    }
+  ]
+}

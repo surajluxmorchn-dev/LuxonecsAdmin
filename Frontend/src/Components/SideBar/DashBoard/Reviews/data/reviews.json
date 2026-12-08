@@ -1,0 +1,202 @@
+{
+  "stats": {
+    "totalReviewsChange": 12
+  },
+  "reviews": [
+    {
+      "id": 1,
+      "category": "Dining",
+      "user": {
+        "name": "Aarav Sharma",
+        "username": "@aarav",
+        "avatar": "https://i.pravatar.cc/80?img=12"
+      },
+      "event": "Spice Garden Bistro",
+      "rating": 5,
+      "textReview": "The food and ambience were excellent and service was fast.",
+      "date": "2026-12-04",
+      "time": "10:30 AM",
+      "status": "Approved"
+    },
+    {
+      "id": 2,
+      "category": "Events",
+      "user": {
+        "name": "Priya Patel",
+        "username": "@priya",
+        "avatar": "https://i.pravatar.cc/80?img=32"
+      },
+      "event": "Heritage City Tour",
+      "rating": 4.5,
+      "textReview": "Great guide and a memorable tour.",
+      "date": "2026-12-02",
+      "time": "4:15 PM",
+      "status": "Pending"
+    },
+    {
+      "id": 3,
+      "category": "Dining",
+      "user": {
+        "name": "Kabir Khan",
+        "username": "@kabir",
+        "avatar": "https://i.pravatar.cc/80?img=11"
+      },
+      "event": "Food Festival",
+      "rating": 4,
+      "textReview": "Good food, though the queue was long.",
+      "date": "2026-11-28",
+      "time": "7:45 PM",
+      "status": "Rejected"
+    },
+    {
+      "id": 4,
+      "category": "Activities",
+      "user": {
+        "name": "Ananya Iyer",
+        "username": "@ananya",
+        "avatar": "https://i.pravatar.cc/80?img=47"
+      },
+      "event": "Sunrise Yoga Session",
+      "rating": 5,
+      "textReview": "Peaceful atmosphere and very attentive instructors.",
+      "date": "2026-12-04",
+      "time": "7:20 AM",
+      "status": "Approved"
+    },
+    {
+      "id": 5,
+      "category": "Stores",
+      "user": {
+        "name": "Rohan Verma",
+        "username": "@rohan",
+        "avatar": "https://i.pravatar.cc/80?img=15"
+      },
+      "event": "Urban Craft Bookstore",
+      "rating": 3.5,
+      "textReview": "Great collection of indie books, though checkout was slightly slow.",
+      "date": "2026-12-03",
+      "time": "9:10 PM",
+      "status": "Pending"
+    },
+    {
+      "id": 6,
+      "category": "Activities",
+      "user": {
+        "name": "Meera Nair",
+        "username": "@meera",
+        "avatar": "https://i.pravatar.cc/80?img=25"
+      },
+      "event": "Pottery Workshop",
+      "rating": 4.5,
+      "textReview": "Hands-on and fun! Took home a nice handmade bowl.",
+      "date": "2026-12-01",
+      "time": "3:00 PM",
+      "status": "Approved"
+    },
+    {
+      "id": 7,
+      "category": "Events",
+      "user": {
+        "name": "Vikram Reddy",
+        "username": "@vikram",
+        "avatar": "https://i.pravatar.cc/80?img=52"
+      },
+      "event": "Acoustic Music Night",
+      "rating": 2,
+      "textReview": "Sound system had frequent static and seating was cramped.",
+      "date": "2026-11-30",
+      "time": "10:05 PM",
+      "status": "Rejected"
+    },
+    {
+      "id": 8,
+      "category": "Stores",
+      "user": {
+        "name": "Sneha Kulkarni",
+        "username": "@sneha",
+        "avatar": "https://i.pravatar.cc/80?img=44"
+      },
+      "event": "Green Leaf Organic Mart",
+      "rating": 5,
+      "textReview": "Fresh produce and clean aisles with helpful staff.",
+      "date": "2026-11-25",
+      "time": "9:40 AM",
+      "status": "Approved"
+    },
+    {
+      "id": 9,
+      "category": "Events",
+      "user": {
+        "name": "Arjun Mehta",
+        "username": "@arjun",
+        "avatar": "https://i.pravatar.cc/80?img=33"
+      },
+      "event": "Comedy Open Mic",
+      "rating": 3,
+      "textReview": "A couple of great sets, overall an average evening.",
+      "date": "2026-11-22",
+      "time": "8:50 PM",
+      "status": "Approved"
+    },
+    {
+      "id": 10,
+      "category": "Stores",
+      "user": {
+        "name": "Divya Menon",
+        "username": "@divya",
+        "avatar": "https://i.pravatar.cc/80?img=29"
+      },
+      "event": "Art & Craft Market",
+      "rating": 4,
+      "textReview": "Vibrant local stalls with plenty of unique gifts.",
+      "date": "2026-11-18",
+      "time": "1:30 PM",
+      "status": "Approved"
+    },
+    {
+      "id": 11,
+      "category": "Play",
+      "user": {
+        "name": "Karan Malhotra",
+        "username": "@karan",
+        "avatar": "https://i.pravatar.cc/80?img=59"
+      },
+      "event": "Indoor Trampoline Park",
+      "rating": 1.5,
+      "textReview": "Safety padding needed better upkeep and wait times were long.",
+      "date": "2026-11-12",
+      "time": "6:45 AM",
+      "status": "Rejected"
+    },
+    {
+      "id": 12,
+      "category": "Dining",
+      "user": {
+        "name": "Neha Gupta",
+        "username": "@neha",
+        "avatar": "https://i.pravatar.cc/80?img=20"
+      },
+      "event": "Coastal Seafood Grill",
+      "rating": 4.5,
+      "textReview": "Fresh catch of the day and delicious coastal spices.",
+      "date": "2026-10-28",
+      "time": "12:15 PM",
+      "status": "Pending"
+    },
+    {
+      "id": 13,
+      "category": "Play",
+      "user": {
+        "name": "Siddharth Rao",
+        "username": "@siddharth",
+        "avatar": "https://i.pravatar.cc/80?img=68"
+      },
+      "event": "VR Arcade Arena",
+      "rating": 5,
+      "textReview": "Immersive multiplayer games and smooth motion tracking.",
+      "date": "2026-10-15",
+      "time": "11:00 PM",
+      "status": "Pending"
+    }
+  ]
+}

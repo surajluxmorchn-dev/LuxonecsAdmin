@@ -1,0 +1,224 @@
+.offer-form {
+    display: flex;
+    min-height: 500px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.fields label {
+    display: block;
+    min-width: 0;
+    color: #222;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.required {
+    color: #ad444c;
+}
+
+.field-error {
+    display: block;
+    margin-top: 5px;
+    color: #ad444c;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.fields input[aria-invalid="true"] {
+    border-color: #ad444c;
+}
+
+.optional {
+    font-weight: 400;
+}
+
+.fields input,
+.fields select,
+.fields textarea,
+.fields .dropdown-trigger {
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        transform 180ms ease;
+}
+
+.fields input,
+.fields select,
+.fields textarea {
+    display: block;
+    width: 100%;
+    min-height: 28px;
+    margin-top: 8px;
+    padding: 6px 9px;
+    border: 1px solid #dedede;
+    border-radius: 2px;
+    background: #fff;
+    color: #505858;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.fields input:focus-visible,
+.fields select:focus-visible,
+.fields textarea:focus-visible,
+.fields .dropdown-trigger:focus-visible {
+    border-color: #547565;
+    outline: none;
+    box-shadow: 0 0 0 4px rgb(67 112 88 / 13%);
+    transform: translateY(-1px);
+}
+
+.fields .dropdown {
+    width: 100%;
+}
+
+.fields .dropdown-trigger {
+    min-height: 34px;
+    margin-top: 8px;
+    padding: 6px 12px;
+    border: 1px solid #dedede;
+    border-radius: 2px;
+    background: #fff;
+    color: #505858;
+    font-size: 13px;
+}
+
+.fields textarea {
+    height: 83px;
+    min-height: 83px;
+    max-height: 83px;
+    padding: 16px;
+    line-height: 1.5;
+    resize: none;
+    overflow: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.fields input::placeholder,
+.fields textarea::placeholder {
+    color: #7a8080;
+    opacity: 1;
+}
+
+.date-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.status-field {
+    max-width: none;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: auto;
+}
+
+.actions button {
+    min-width: 100px;
+    padding: 7px 10px;
+    border: 1px solid #ddd;
+    border-radius: 2px;
+    font-size: 12px;
+    transition:
+        background-color 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease,
+        color 160ms ease,
+        transform 120ms ease;
+}
+
+.cancel {
+    background: #f7f7f6;
+    color: #646a6c;
+}
+
+.delete {
+    border-color: #e6bfc2 !important;
+    background: #fff4f4;
+    color: #a3333c;
+}
+
+.delete:hover {
+    border-color: #c6535a !important;
+    background: #fce4e5;
+    color: #8c252c;
+}
+
+.save {
+    border-color: #b5d1dd !important;
+    background: #c6dfe8;
+    color: #293d78;
+}
+
+.save:hover {
+    border-color: #6f9caf !important;
+    background: #8fb9cb;
+    color: #20336b;
+    box-shadow: 0 3px 8px rgb(41 61 120 / 24%);
+}
+
+.cancel:hover {
+    border-color: #c5cbd2;
+    background: #e8edf2;
+    color: #364453;
+}
+
+.actions button:hover {
+    transform: translateY(-1px);
+}
+
+.actions button:active {
+    transform: translateY(0) scale(0.97);
+}
+
+@media (min-width: 761px) and (max-width: 950px) {
+    .actions.has-delete {
+        gap: 6px;
+    }
+
+    .actions.has-delete button {
+        min-width: 0;
+        flex: 1;
+        padding-right: 4px;
+        padding-left: 4px;
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fields input,
+    .fields select,
+    .fields textarea,
+    .fields .dropdown-trigger {
+        transition: none;
+    }
+
+    .fields input:focus-visible,
+    .fields select:focus-visible,
+    .fields textarea:focus-visible,
+    .fields .dropdown-trigger:focus-visible {
+        transform: none;
+    }
+
+    .actions button {
+        transition: none;
+    }
+
+    .actions button:hover,
+    .actions button:active {
+        transform: none;
+    }
+}
